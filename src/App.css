@@ -1,0 +1,48 @@
+:root {
+  height: 100%;
+}
+
+/* Clases personalizadas para botones del navbar */
+.nav-button {
+  padding: 0.5rem 1rem;
+  color: #2563eb;
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  outline: none;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.nav-button:hover {
+  color: #1d4ed8;
+}
+
+.nav-button::after {
+  content: '';
+  display: block;
+  height: 0.125rem;
+  width: 0;
+  background: #2563eb;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: width 0.2s;
+}
+
+.nav-button:hover::after {
+  width: 100%;
+}
+
+.nav-button-mobile {
+  width: 100%;
+  position: relative !important;
+}
+
+.nav-button-mobile::after {
+  display: none !important;
+}
+
+.nav-button-mobile:hover::after {
+  display: none !important;
+}
